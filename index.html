@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Stone Paper Scissor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <h1>Stone Paper Scissor</h1>
+
+  <div class="score-board">
+    <div class="score">
+      <p>YOU</p>
+      <span id="user-score">0</span>
+    </div>
+    <div class="score">
+      <p>COMPUTER</p>
+      <span id="computer-score">0</span>
+    </div>
+  </div>
+  <div class="container">
+    
+<div class="choices">
+  <button onclick="playGame('stone')"><i class="fas fa-hand-rock"></i></button>
+  <button onclick="playGame('paper')"><i class="fas fa-hand-paper"></i></button>
+  <button onclick="playGame('scissor')"><i class="fas fa-hand-scissors"></i></button>
+</div>
+
+
+    <p id="result">Make your move</p>
+
+  </div>
+  <button class="rules-btn" onclick="openRules()">Rules</button>
+
+  <div class="rules-popup" id="rules">
+    <h3>Game Rules</h3>
+    <ul>
+      <li>Stone beats Scissor</li>
+      <li>Paper beats Stone</li>
+      <li>Scissor beats Paper</li>
+    </ul>
+    <button onclick="closeRules()">Close</button>
+  </div>
+ <div id="celebration">🎉 🏆 HURRAY! 🏆 🎉</div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
